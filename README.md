@@ -66,7 +66,8 @@ thirty absolute days. App URL/email defaults and tokens remain in DealContext's
 own state directory. Signed assertions last sixty seconds, are single-use and
 bound to `https://crm.pocketcontext.com`. Application access lasts at most fifteen
 minutes from assertion issue time; refresh, protected-file tokens and realtime
-cannot extend that boundary. Ordinary commands renew through identity without a
+cannot extend that boundary. Commands, including `whoami`, reuse the saved app
+token and renew through identity only within two minutes of its expiry, without a
 browser or automatic fallback. Existing disabled-account checks and CRM permissions
 remain authoritative.
 
