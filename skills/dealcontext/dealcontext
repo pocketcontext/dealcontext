@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["dealcontext-client @ git+https://github.com/pocketcontext/dealcontext.git@957894a85fab39b8fba14c261be67d3cfbfee7a9"]
+# dependencies = ["dealcontext-client @ git+https://github.com/pocketcontext/dealcontext.git@72b083c8167da4d88a6123c5932d3d4b1f760308"]
 # ///
 from dealcontext_client.cli import main
 
